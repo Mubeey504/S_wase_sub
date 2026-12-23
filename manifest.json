@@ -1,0 +1,10 @@
+{
+  "name": "S. Wase Sub",
+  "short_name": "S Wase Sub",
+  "description": "Buy Airtime and Data Bundles Easily.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0755cc",
+  "orientation": "portrait"
+} 
